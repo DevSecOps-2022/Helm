@@ -1,0 +1,3 @@
+Deployment:
+  replicas: 4
+  imageTag: 1.16-alpine
